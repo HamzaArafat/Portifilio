@@ -93,7 +93,7 @@ export default function Contact() {
           zIndex: 1,
         }}
       >
-        <div className="contactContainer">
+        <div className={styles.contactContainer}>
 
           {/* ── Left card: info ── */}
           <div
@@ -219,8 +219,8 @@ export default function Contact() {
               <div style={{ display: "flex", alignItems: "center", gap: 12 }}>
                 <span style={{ color: "#3b7ff5", fontSize: 14 }}>📧</span>
                 <a
-                  href="mailto:hamza.arafat@example.com"
-                  className="contact-link"
+                  href="mailto:hamzaalatterde@gmail.com"
+                  className={styles.contactLink}
                   style={{
                     color: "rgba(255,255,255,0.7)",
                     fontSize: "clamp(13px, 1.1vw, 14px)",
@@ -229,7 +229,7 @@ export default function Contact() {
                     wordBreak: "break-word",
                   }}
                 >
-                  hamza.arafat@example.com
+                  hamzaalatterde@gmail.com
                 </a>
               </div>
               <div style={{ display: "flex", alignItems: "center", gap: 12 }}>
@@ -257,7 +257,7 @@ export default function Contact() {
               onSubmit={handleSubmit}
               style={{ display: "flex", flexDirection: "column", gap: 18 }}
             >
-              <div className="name-email-grid">
+              <div className={styles.nameEmailGrid}>
                 <div>
                   <label
                     style={{
@@ -276,7 +276,7 @@ export default function Contact() {
                     value={formData.name}
                     onChange={handleChange}
                     placeholder="John Doe"
-                    className="form-input"
+                    className={styles.formInput}
                   />
                 </div>
                 <div>
@@ -297,7 +297,7 @@ export default function Contact() {
                     value={formData.email}
                     onChange={handleChange}
                     placeholder="john@example.com"
-                    className="form-input"
+                    className={styles.formInput}
                   />
                 </div>
               </div>
@@ -320,7 +320,7 @@ export default function Contact() {
                   value={formData.subject}
                   onChange={handleChange}
                   placeholder="Project Inquiry / Hi!"
-                  className="form-input"
+                  className={styles.formInput}
                 />
               </div>
 
@@ -342,7 +342,7 @@ export default function Contact() {
                   value={formData.phoneNumber}
                   onChange={handleChange}
                   placeholder="+20 1XX XXX XXXX"
-                  className="form-input"
+                  className={styles.formInput}
                 />
               </div>
 
@@ -364,12 +364,12 @@ export default function Contact() {
                   value={formData.message}
                   onChange={handleChange}
                   placeholder="Tell me about your project details..."
-                  className="form-input"
+                  className={styles.formInput}
                   style={{ resize: "none" }}
                 />
               </div>
 
-              <button type="submit" className="send-btn">
+              <button type="submit" className={styles.sendBtn}>
                 Send Message
               </button>
             </form>
