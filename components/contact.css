@@ -1,0 +1,65 @@
+/* الكانتينر الأساسي: مجبر يكون عمودين جنب بعض في كل الشاشات */
+.contactContainer {
+  display: grid;
+  /* العمود الأول يأخذ 4 أجزاء والثاني 5 أجزاء دايماً */
+  grid-template-columns: 4.3fr 4.7fr; 
+  /* مسافة مرنة تصغر جداً في الموبايل وتكبر في الشاشات الكبيرة */
+  gap: clamp(8px, 2vw, 40px); 
+}
+
+/* تقسيم شبكة الاسم والإيميل داخل الفورم: مجبرين يكونوا تحت بعض في الموبايل عشان العرض ميمطش */
+.name-email-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+/* تنسيق حقول الإدخال */
+.form-input {
+  width: 100%;
+  box-sizing: border-box;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 8px;
+  /* تصغير الحشو الداخلي في الموبايل */
+  padding: clamp(8px, 1.2vw, 14px) clamp(10px, 1.5vw, 18px);
+  font-size: clamp(11px, 1.1vw, 14px);
+  color: #fff;
+  transition: border-color 0.3s, box-shadow 0.3s, background 0.3s;
+  outline: none;
+}
+
+.form-input::placeholder {
+  color: rgba(255, 255, 255, 0.25);
+}
+
+.form-input:focus {
+  border-color: #3b7ff5;
+  background: rgba(59, 127, 245, 0.03);
+  box-shadow: 0 0 0 3px rgba(59, 127, 245, 0.15);
+}
+
+/* زر الإرسال */
+.send-btn {
+  background: #3b7ff5;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: clamp(10px, 1.5vw, 16px);
+  font-size: clamp(12px, 1.2vw, 15px);
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 20px rgba(59, 127, 245, 0.25);
+  transition: background 0.3s, transform 0.2s;
+  margin-top: 4px;
+  width: 100%;
+}
+
+.send-btn:hover {
+  background: #2d6ef0;
+  transform: translateY(-1px);
+}
+
+.contact-link:hover {
+  color: #fff !important;
+} 
