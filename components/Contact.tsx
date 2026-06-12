@@ -2,7 +2,7 @@
 
 import React, { useState, useEffect } from "react";
 import Swal from "sweetalert2";
-import "./contact.css";
+import styles from "./contact.css";
 
 interface ContactFormData {
   name: string;
